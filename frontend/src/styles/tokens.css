@@ -1,0 +1,73 @@
+/* Tokens de design — toutes les valeurs de l'interface sont définies ici */
+
+:root {
+  /* Arrière-plans */
+  --color-bg:           #F5F5F7;
+  --color-bg-elev:      #FFFFFF;
+  --color-surface:      rgba(255, 255, 255, 0.72);
+
+  /* Bordures */
+  --color-border:       rgba(0, 0, 0, 0.08);
+  --color-border-strong: rgba(0, 0, 0, 0.16);
+
+  /* Texte */
+  --color-text:         #1D1D1F;
+  --color-text-2:       #3A3A3C;
+  --color-text-3:       #6E6E73;
+
+  /* Accentuation */
+  --color-accent:       #0071E3;
+  --color-accent-hover: #0077ED;
+  --color-accent-soft:  rgba(0, 113, 227, 0.08);
+
+  /* Sévérité */
+  --color-critical:     #D70015;
+  --color-critical-bg:  rgba(215, 0, 21, 0.08);
+  --color-high:         #FF6900;
+  --color-high-bg:      rgba(255, 105, 0, 0.08);
+  --color-medium:       #F5A623;
+  --color-medium-bg:    rgba(245, 166, 35, 0.08);
+  --color-low:          #34C759;
+  --color-low-bg:       rgba(52, 199, 89, 0.08);
+
+  /* Ombres */
+  --shadow-sm:   0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md:   0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-focus: 0 0 0 3px rgba(0, 113, 227, 0.30);
+
+  /* Rayons */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  14px;
+  --radius-xl:  20px;
+}
+
+[data-theme="dark"] {
+  --color-bg:           #000000;
+  --color-bg-elev:      #1C1C1E;
+  --color-surface:      rgba(28, 28, 30, 0.80);
+
+  --color-border:       rgba(255, 255, 255, 0.10);
+  --color-border-strong: rgba(255, 255, 255, 0.20);
+
+  --color-text:         #F5F5F7;
+  --color-text-2:       #EBEBF0;
+  --color-text-3:       #8E8E93;
+
+  --color-accent:       #2997FF;
+  --color-accent-hover: #3BA3FF;
+  --color-accent-soft:  rgba(41, 151, 255, 0.12);
+
+  --color-critical:     #FF453A;
+  --color-critical-bg:  rgba(255, 69, 58, 0.12);
+  --color-high:         #FF9F0A;
+  --color-high-bg:      rgba(255, 159, 10, 0.12);
+  --color-medium:       #FFD60A;
+  --color-medium-bg:    rgba(255, 214, 10, 0.12);
+  --color-low:          #30D158;
+  --color-low-bg:       rgba(48, 209, 88, 0.12);
+
+  --shadow-sm:   0 1px 3px rgba(0, 0, 0, 0.40);
+  --shadow-md:   0 4px 16px rgba(0, 0, 0, 0.50);
+  --shadow-focus: 0 0 0 3px rgba(41, 151, 255, 0.35);
+}

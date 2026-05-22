@@ -1,4 +1,6 @@
-const BASE = '/api';
+//const BASE = '/api';
+//fix: use VITE_API_URL for production backend
+const BASE = (import.meta.env.VITE_API_URL ?? '') + '/api';
 
 export async function analyzeApp({ file, description, lang = 'fr' }) {
   const form = new FormData();

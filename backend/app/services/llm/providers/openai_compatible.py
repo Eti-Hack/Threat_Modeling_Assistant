@@ -7,7 +7,8 @@ class OpenAICompatibleProvider(LLMProvider):
 
     def __init__(self):
         import openai  # noqa: PLC0415
-        self._client = openai.AsyncOpenAI(api_key="none", base_url=settings.llm_base_url)
+        #self._client = openai.AsyncOpenAI(api_key="none", base_url=settings.llm_base_url)
+        self._client = openai.AsyncOpenAI(api_key=settings.openai_api_key or "none", base_url=settings.llm_base_url)
         self._model = settings.llm_model
 
     async def complete(self, messages, max_tokens=2048, temperature=0.2, response_format=None) -> LLMResponse:

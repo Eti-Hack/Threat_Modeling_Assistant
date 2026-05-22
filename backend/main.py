@@ -1,3 +1,6 @@
+import logging
+logging.getLogger("androguard").setLevel(logging.WARNING)
+
 import asyncio
 from contextlib import asynccontextmanager
 

@@ -21,8 +21,8 @@ Upload an APK (or describe your app), answer 6 context questions, and get a stru
 ## Quick Start
 
 ```bash
-git clone https://github.com/Eti-Hack/SecReGen.git
-cd SecReGen
+git clone https://github.com/Eti-Hack/Threat_Modeling_Assistant.git
+cd Threat_Modeling_Assistant
 cp .env.example .env
 docker compose up --build
 ```
@@ -87,7 +87,7 @@ docker compose up --build
 ## Architecture
 
 ```
-threat-modeling-assistant/
+Threat_Modeling_Assistant/
 ├── docker-compose.yml
 ├── .env / .env.example
 ├── backend/                        # FastAPI — Python 3.12
@@ -177,6 +177,26 @@ if provider == "my_provider":
 ```
 
 3. Document the required env vars in `.env.example`.
+
+---
+
+## Paper
+
+This tool is the implementation behind the paper *An LLM-Augmented Threat Modeling Assistant for Android Applications*, which covers the STRIDE and LINDDUN prompt design, the MASVS v2 mapping, and the evaluation.
+
+Read it here: https://drive.google.com/file/d/1_1JWD7gHgBqunbEKGQCMPQ5vAU0zeaVo/view?usp=sharing
+
+---
+
+## Status and limitations
+
+This is a research prototype, released as the artifact for the paper above. Known boundaries:
+
+- **Sessions are in memory**, with a one-hour TTL. Restarting the backend loses active sessions. There is no database.
+- **The API has no authentication.** It is meant to run locally or behind your own gateway, not exposed to the internet as is.
+- **LLM output is validated against a Pydantic schema, not against ground truth.** A model can still produce a plausible threat that does not apply to the app under analysis. The output is a starting point for a human threat modeling session, not a verdict.
+- **APK extraction is static only.** No dynamic analysis, no instrumentation, no network capture.
+- **`mock` is the default provider** so the workflow can be explored with no key. Switch provider in `.env` before drawing any conclusion from the output.
 
 ---
 
